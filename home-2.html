@@ -123,51 +123,55 @@
   <main class="flex-grow">
     
     <!-- HOME 2 SECTION 1 — SPLIT-SCREEN EDITORIAL HERO -->
-    <section class="min-h-[90vh] grid grid-cols-1 lg:grid-cols-12 border-b border-brass/20">
-      
-      <!-- Left Column: Editorial Headline & Narrative (7 cols) -->
-      <div class="lg:col-span-7 p-8 sm:p-14 lg:p-20 flex flex-col justify-between bg-ivory-paper dark:bg-[#161310] relative">
-        <div class="space-y-8 max-w-2xl">
-          <div class="inline-flex items-center gap-3 px-3 py-1 rounded bg-brass/10 text-brass text-xs font-mono">
-            <span>VOL. 02 — THE RITUAL OF PHYSICAL SOUND</span>
+    <section class="border-b border-brass/20 bg-ivory dark:bg-[#12100e] py-12 sm:py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          
+          <!-- Left Column: Editorial Headline & Narrative (7 cols) -->
+          <div class="lg:col-span-7 flex flex-col justify-between space-y-8">
+            <div class="space-y-8 max-w-2xl">
+              <div class="inline-flex items-center gap-3 px-3 py-1 rounded bg-brass/10 text-brass text-xs font-mono">
+                <span>VOL. 02 — THE RITUAL OF PHYSICAL SOUND</span>
+              </div>
+
+              <h1 class="font-serif-display text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.08] text-espresso dark:text-ivory">
+                Music sounds different when you <span class="italic font-serif-editorial text-brass block">slow down.</span>
+              </h1>
+
+              <p class="font-sans-ui text-base sm:text-lg text-muted leading-relaxed font-light">
+                In an era of disposable streams, vinyl invites tangible reverence. Holding a 180-gram jacket, placing the diamond needle into the groove, and settling into the acoustic air.
+              </p>
+
+              <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                <a href="#why-vinyl" class="px-8 py-4 bg-espresso text-ivory dark:bg-brass dark:text-espresso font-semibold uppercase tracking-wider text-xs rounded hover:bg-brass hover:text-espresso transition-all text-center">
+                  Explore The Analog Essay
+                </a>
+                <a href="#signal-chain" class="px-8 py-4 border border-brass text-brass font-semibold uppercase tracking-wider text-xs rounded hover:bg-brass/10 transition-colors text-center">
+                  Build Your Setup
+                </a>
+              </div>
+            </div>
+
+            <div class="pt-8 mt-8 border-t border-brass/15 flex items-center justify-between text-xs font-mono text-muted">
+              <span>CURATED ARCHIVE 1952–2026</span>
+              <span class="text-brass">PARIS & LONDON SHOWROOMS</span>
+            </div>
           </div>
 
-          <h1 class="font-serif-display text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.08] text-espresso dark:text-ivory">
-            Music sounds different when you <span class="italic font-serif-editorial text-brass block">slow down.</span>
-          </h1>
-
-          <p class="font-sans-ui text-base sm:text-lg text-muted leading-relaxed font-light">
-            In an era of disposable streams, vinyl invites tangible reverence. Holding a 180-gram jacket, placing the diamond needle into the groove, and settling into the acoustic air.
-          </p>
-
-          <div class="flex flex-col sm:flex-row gap-4 pt-4">
-            <a href="#why-vinyl" class="px-8 py-4 bg-espresso text-ivory dark:bg-brass dark:text-espresso font-semibold uppercase tracking-wider text-xs rounded hover:bg-brass hover:text-espresso transition-all text-center">
-              Explore The Analog Essay
-            </a>
-            <a href="#signal-chain" class="px-8 py-4 border border-brass text-brass font-semibold uppercase tracking-wider text-xs rounded hover:bg-brass/10 transition-colors text-center">
-              Build Your Setup
-            </a>
+          <!-- Right Column: Dramatic Turntable Needle Close-up (5 cols) -->
+          <div class="lg:col-span-5 relative min-h-[420px] sm:min-h-[500px] rounded-2xl overflow-hidden border-2 border-brass/30 shadow-2xl bg-espresso img-zoom-container flex flex-col justify-end">
+            <img src="https://images.unsplash.com/photo-1539375665275-f9de415ef9ac?q=80&w=1200" alt="Turntable Needle Stylus in Groove Close-up" class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-espresso via-transparent to-transparent opacity-75"></div>
+            
+            <div class="relative z-10 m-6 p-6 bg-espresso/80 border border-brass/30 backdrop-blur-md rounded-lg text-ivory">
+              <span class="text-[10px] font-mono text-brass uppercase block mb-1">STYLUS DETAIL</span>
+              <p class="font-serif-display text-lg font-semibold">Ortofon SPU Moving Coil Cartridge</p>
+              <p class="text-xs text-ivory/70 mt-1 font-light">Custom elliptical diamond tracing micro-groove modulations with 0.001mm precision.</p>
+            </div>
           </div>
-        </div>
 
-        <div class="pt-12 mt-12 border-t border-brass/15 flex items-center justify-between text-xs font-mono text-muted">
-          <span>CURATED ARCHIVE 1952–2026</span>
-          <span class="text-brass">PARIS & LONDON SHOWROOMS</span>
         </div>
       </div>
-
-      <!-- Right Column: Dramatic Turntable Needle Close-up (5 cols) -->
-      <div class="lg:col-span-5 relative min-h-[400px] bg-espresso overflow-hidden img-zoom-container">
-        <img src="https://images.unsplash.com/photo-1539375665275-f9de415ef9ac?q=80&w=1200" alt="Turntable Needle Stylus in Groove Close-up" class="w-full h-full object-cover">
-        <div class="absolute inset-0 bg-gradient-to-t from-espresso via-transparent to-transparent opacity-60"></div>
-        
-        <div class="absolute bottom-8 left-8 right-8 p-6 bg-espresso/80 border border-brass/30 backdrop-blur-md rounded-lg text-ivory">
-          <span class="text-[10px] font-mono text-brass uppercase block mb-1">STYLUS DETAIL</span>
-          <p class="font-serif-display text-lg font-semibold">Ortofon SPU Moving Coil Cartridge</p>
-          <p class="text-xs text-ivory/70 mt-1 font-light">Custom elliptical diamond tracing micro-groove modulations with 0.001mm precision.</p>
-        </div>
-      </div>
-
     </section>
 
     <!-- HOME 2 SECTION 2 — WHY VINYL (VISUAL ESSAY) -->
@@ -540,11 +544,9 @@
     <section class="py-24 bg-ivory-paper dark:bg-[#161310]">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
-          <div>
-            <span class="text-xs uppercase tracking-widest text-brass font-semibold">Community & Passions</span>
-            <h2 class="font-serif-display text-3xl sm:text-5xl font-bold mt-2">Collector Testimonials & Stories</h2>
-          </div>
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-2">
+          <span class="text-xs uppercase tracking-widest text-brass font-semibold">Community & Passions</span>
+          <h2 class="font-serif-display text-3xl sm:text-5xl font-bold mt-2">Collector Testimonials & Stories</h2>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -737,7 +739,7 @@
         <div class="space-y-3">
           <h4 class="font-serif-display text-sm font-bold text-brass uppercase tracking-wider mb-2">Society Newsletter</h4>
           <form class="newsletter-form space-y-2">
-            <input type="email" required placeholder="collector@domain.com" class="w-full px-3 py-2 rounded bg-espresso/5 dark:bg-ivory/5 border border-brass/30 text-espresso dark:text-ivory text-xs">
+            <input type="email" required placeholder="collector@domain.com" class="w-full px-3 py-2 rounded bg-espresso/5 dark:bg-ivory/5 border border-brass/30 text-espresso dark:text-ivory text-xs placeholder:text-espresso/40 dark:placeholder:text-ivory/50 focus:border-brass focus:outline-none">
             <button type="submit" class="w-full py-2 bg-brass text-espresso font-semibold uppercase tracking-wider text-[10px] rounded hover:bg-copper hover:text-white">Subscribe</button>
           </form>
         </div>
